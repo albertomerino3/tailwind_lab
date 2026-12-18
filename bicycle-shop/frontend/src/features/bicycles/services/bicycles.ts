@@ -28,7 +28,17 @@ const bicycles: Bicycle[] = [
     description: 'Suspensión delantera para rutas con terreno irregular.',
     image: new URL('../images/pinar.jpg', import.meta.url).href,
     price: 749,
-    available: false },
+    available: false
+  },
+  {
+    id: 'invent',
+    name: 'inventado todo',
+    category: 'Urbana',
+    description: 'no sabes como me invent',
+    image: new URL('../images/pinar.jpg', import.meta.url).href,
+    price: 7777,
+    available: false
+  }
 ]
 
 export function getBicycles(): readonly Bicycle[] {
