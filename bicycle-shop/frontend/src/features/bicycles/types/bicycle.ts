@@ -4,6 +4,7 @@ export type Bicycle = {
   category: 'Urbana' | 'Gravel' | 'Montaña'
   description: string
   image?: string
+  imageAlt? :string
   price: number
   available: boolean
 }
